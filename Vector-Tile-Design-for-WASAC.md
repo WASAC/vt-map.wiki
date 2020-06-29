@@ -7,7 +7,7 @@ You can also see our database design from [here](https://github.com/WASAC/databa
 |---|---|---|---|---|
 |1|[pipeline](#pipeline)|11|15|LineString|
 |2|[connection](#connection)|15|15|Point|
-|3|[chamber](#chamber)|14|16|Point|
+|3|[chamber](#chamber)|14|15|Point|
 |4|[watersource](#watersource)|12|15|Point|
 |5|[reservoir](#reservoir)|12|15|Point|
 |6|[pumping_station](#pumping_station)|12|15|Point|
