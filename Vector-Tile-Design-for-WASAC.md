@@ -5,14 +5,14 @@ You can also see our database design from [here](https://github.com/WASAC/databa
 
 |No|Layer|Min Zoom|Max Zoom|Geometry Type|
 |---|---|---|---|---|
-|1|[pipeline](#pipeline)|11|16|LineString|
-|2|[connection](#connection)|15|16|Point|
+|1|[pipeline](#pipeline)|11|15|LineString|
+|2|[connection](#connection)|15|15|Point|
 |3|[chamber](#chamber)|14|16|Point|
-|4|[watersource](#watersource)|12|16|Point|
-|5|[reservoir](#reservoir)|12|16|Point|
-|6|[pumping_station](#pumping_station)|12|16|Point|
-|7|[wss](#wss)|9|16|Polygon|
-|8|[wss_annotation](#wss_annotation)|10|16|Point|
+|4|[watersource](#watersource)|12|15|Point|
+|5|[reservoir](#reservoir)|12|15|Point|
+|6|[pumping_station](#pumping_station)|12|15|Point|
+|7|[wss](#wss)|9|15|Polygon|
+|8|[wss_annotation](#wss_annotation)|10|15|Point|
 
 ## 2. List of Columns for each layers
 ### pipeline
