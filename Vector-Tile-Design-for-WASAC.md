@@ -5,14 +5,22 @@ You can also see our database design from [here](https://github.com/WASAC/databa
 
 |No|Layer|Min Zoom|Max Zoom|Geometry Type|
 |---|---|---|---|---|
-|1|[pipeline](#pipeline)|11|15|LineString|
-|2|[connection](#connection)|15|15|Point|
-|3|[chamber](#chamber)|14|15|Point|
-|4|[watersource](#watersource)|12|15|Point|
-|5|[reservoir](#reservoir)|12|15|Point|
-|6|[pumping_station](#pumping_station)|12|15|Point|
-|7|[wss](#wss)|9|15|Polygon|
-|8|[wss_annotation](#wss_annotation)|10|15|Point|
+|1|[pipeline](#pipeline)|11|14|LineString|
+|2|[connection](#connection)|14|14|Point|
+|3|[chamber](#chamber)|14|14|Point|
+|4|[watersource](#watersource)|12|14|Point|
+|5|[reservoir](#reservoir)|12|14|Point|
+|6|[pumping_station](#pumping_station)|12|14|Point|
+|7|[wss](#wss)|9|14|Polygon|
+|8|[wss_annotation](#wss_annotation)|11|15|Point|
+|9|[district](#district)|8|14|Polygon|
+|10|[district_annotation](#district_annotation)|8|11|Point|
+|11|[sector](#sector)|10|14|Polygon|
+|12|[sector_annotation](#sector_annotation)|10|14|Point|
+|13|[cell](#cell)|13|14|Polygon|
+|14|[cell_annotation](#cell_annotation)|13|14|Point|
+|15|[village](#village)|14|14|Polygon|
+|16|[village_annotation](#village_annotation)|14|14|Point|
 
 ## 2. List of Columns for each layers
 ### pipeline
@@ -119,13 +127,54 @@ You can also see our database design from [here](https://github.com/WASAC/databa
 |No|Column|Data Type|
 |---|---|---|
 |1| wss_id |Integer|
-|2| wss_name | String |
-|3| wss_type |String|
-|4| status | String |
-|5| description | String |
+|2| wss_type |String|
 
 ### wss_annotation
 |No|Column|Data Type|
 |---|---|---|
 |1| wss_id |Integer|
 |2| wss_name | String |
+
+### district
+|No|Column|Data Type|
+|---|---|---|
+|1| dist_id |Integer|
+
+### district_annotation
+|No|Column|Data Type|
+|---|---|---|
+|1| dist_id |Integer|
+|2| district | String |
+
+### sector
+|No|Column|Data Type|
+|---|---|---|
+|1| sect_id |Integer|
+
+### sector_annotation
+|No|Column|Data Type|
+|---|---|---|
+|1| sect_id |Integer|
+|2| sector | String |
+
+### cell
+|No|Column|Data Type|
+|---|---|---|
+|1| cell_id |Integer|
+
+### cell_annotation
+|No|Column|Data Type|
+|---|---|---|
+|1| cell_id |Integer|
+|2| cell | String |
+
+### village
+|No|Column|Data Type|
+|---|---|---|
+|1| vill_id |Integer|
+
+### village_annotation
+|No|Column|Data Type|
+|---|---|---|
+|1| vill_id |Integer|
+|2| village | String |
