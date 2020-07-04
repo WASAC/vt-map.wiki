@@ -27,7 +27,7 @@ I estimated the number of page views is approximately `41,400` per month. I esti
 
 If WASAC's usage will exceed 50,000 requests, we may consider to change base map services from Mapbox to Maptiler. Maptiler will provide base map for free of charge upto 100,000 requests per month. You can see more details about Maptiler's pricing [here](https://www.maptiler.com/cloud/plans/). 
 
-| Organization | No of Organization | No of Users per Organizaiton | Total No of Users | Page Views per day | Total PVs per day | Estimated PV per month |
+| Organization | No of Organization | No of Users per Organizaiton | Total No of Users | Page Views per person | Total PVs per day | Estimated PV per month |
 |-|-|-|-|-|-|-|
 | Districts | 30 | 1 | 30 | 3 | 90 | 2700 |
 | POs | 80 | 5 | 400 | 3 | 1200 | 36000 |
